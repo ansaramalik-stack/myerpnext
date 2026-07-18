@@ -1,47 +1,563 @@
 [
-  {
-    "doctype": "User",
-    "name": "store1@motofast.office",
-    "email": "store1@motofast.office",
-    "first_name": "Noman",
-    "roles": [{ "role": "iStock User" }],
-    "enabled": 1,
-    "new_password": "store1@12345"
-  },
-  {
-    "doctype": "User",
-    "name": "sales1@motofast.office",
-    "email": "sales1@motofast.office",
-    "first_name": "Nadeem Butt",
-    "roles": [{ "role": "iSales User" }],
-    "enabled": 1,
-    "new_password": "sales1@12345"
-  },
-  {
-    "doctype": "User",
-    "name": "sales2@motofast.office",
-    "email": "sales2@motofast.office",
-    "first_name": "ILyas Qaisar",
-    "roles": [{ "role": "iSales User" }],
-    "enabled": 1,
-    "new_password": "sales2@12345"
-  },
-  {
-    "doctype": "User",
-    "name": "mfg1@motofast.office",
-    "email": "mfg1@motofast.office",
-    "first_name": "Mubashir Ali",
-    "roles": [{ "role": "iManufacture User" }],
-    "enabled": 1,
-    "new_password": "mfg1@12345"
-  },
-  {
-    "doctype": "User",
-    "name": "account1@motofast.office",
-    "email": "account1@motofast.office",
-    "first_name": "Ali Mumtaz",
-    "roles": [{ "role": "iAccount User" }],
-    "enabled": 1,
-    "new_password": "account1@12345"
-  }
+ {
+  "active_sessions": [],
+  "allowed_in_mentions": 0,
+  "api_key": null,
+  "api_secret": null,
+  "banner_image": null,
+  "bio": null,
+  "birth_date": null,
+  "block_modules": [
+   {
+    "module": "Accounts"
+   },
+   {
+    "module": "Assets"
+   },
+   {
+    "module": "Automation"
+   },
+   {
+    "module": "Bulk Transaction"
+   },
+   {
+    "module": "Communication"
+   },
+   {
+    "module": "Contacts"
+   },
+   {
+    "module": "Core"
+   },
+   {
+    "module": "CRM"
+   },
+   {
+    "module": "Custom"
+   },
+   {
+    "module": "Custom ERPNEXT"
+   },
+   {
+    "module": "Desk"
+   },
+   {
+    "module": "EDI"
+   },
+   {
+    "module": "Email"
+   },
+   {
+    "module": "ERPNext Integrations"
+   },
+   {
+    "module": "Geo"
+   },
+   {
+    "module": "HR"
+   },
+   {
+    "module": "Integrations"
+   },
+   {
+    "module": "Maintenance"
+   },
+   {
+    "module": "Manufacturing"
+   },
+   {
+    "module": "Myerpnext"
+   },
+   {
+    "module": "Partners Drawing"
+   },
+   {
+    "module": "Payroll"
+   },
+   {
+    "module": "Portal"
+   },
+   {
+    "module": "Printing"
+   },
+   {
+    "module": "Projects"
+   },
+   {
+    "module": "Quality Management"
+   },
+   {
+    "module": "Regional"
+   },
+   {
+    "module": "Selling"
+   },
+   {
+    "module": "Setup"
+   },
+   {
+    "module": "Subcontracting"
+   },
+   {
+    "module": "Support"
+   },
+   {
+    "module": "Telephony"
+   },
+   {
+    "module": "Utilities"
+   },
+   {
+    "module": "Website"
+   },
+   {
+    "module": "Workflow"
+   }
+  ],
+  "bulk_actions": 0,
+  "bypass_restrict_ip_check_if_2fa_enabled": 0,
+  "code_editor_type": null,
+  "dashboard": 0,
+  "default_app": null,
+  "default_workspace": null,
+  "defaults": [],
+  "desk_theme": null,
+  "docstatus": 0,
+  "doctype": "User",
+  "document_follow_frequency": null,
+  "document_follow_notify": 0,
+  "email": "store1@motofast.office",
+  "email_signature": null,
+  "enabled": 1,
+  "first_name": "Asad",
+  "follow_assigned_documents": 0,
+  "follow_commented_documents": 0,
+  "follow_created_documents": 0,
+  "follow_liked_documents": 0,
+  "follow_shared_documents": 0,
+  "form_navigation_buttons": 0,
+  "form_sidebar": 0,
+  "full_name": "Asad",
+  "gender": null,
+  "home_settings": null,
+  "interest": null,
+  "language": null,
+  "last_active": "2026-07-18 12:49:19.223190",
+  "last_ip": "192.168.33.46",
+  "last_known_versions": "{\"frappe\": {\"title\": \"Frappe Framework\", \"description\": \"Full stack web framework with Python, Javascript, MariaDB, Redis, Node\", \"branch\": \"version-16\", \"color\": null, \"logo\": \"/assets/frappe/images/frappe-framework-logo.svg\", \"version\": \"16.25.0\"}, \"erpnext\": {\"title\": \"ERPNext\", \"description\": \"ERP made simple\", \"branch\": \"version-16\", \"color\": \"#e74c3c\", \"logo\": \"/assets/erpnext/images/erpnext-logo.svg\", \"version\": \"16.26.0\"}, \"hrms\": {\"title\": \"Frappe HR\", \"description\": \"Modern HR and Payroll Software\", \"branch\": \"version-16\", \"color\": null, \"logo\": \"/assets/hrms/images/frappe-hr-logo.svg\", \"version\": \"16.10.1\"}, \"partners_drawing\": {\"title\": \"Partners Drawing\", \"description\": \"All partners withdrawing will be captured in this app\", \"branch\": \"main\", \"color\": null, \"logo\": null, \"version\": \"0.0.1\"}, \"myerpnext\": {\"title\": \"Myerpnext\", \"description\": \"My erpnext16 Customizations\", \"branch\": \"main\", \"color\": null, \"logo\": null, \"version\": \"0.0.1\"}, \"custom_erpnext\": {\"title\": \"Custom ERPNEXT\", \"description\": \"CUstom Doctypes inherited from Core Doctypes will be managed in this App \", \"branch\": \"version-16\", \"color\": null, \"logo\": null, \"version\": \"0.0.1\"}}",
+  "last_login": "2026-07-18 12:49:16.762450",
+  "last_name": null,
+  "last_password_reset_date": null,
+  "last_reset_password_key_generated_on": null,
+  "list_sidebar": 0,
+  "location": null,
+  "login_after": 0,
+  "login_before": 0,
+  "logout_all_sessions": 0,
+  "middle_name": null,
+  "mobile_no": null,
+  "modified": "2026-07-18 12:47:54.425734",
+  "module_profile": null,
+  "mute_sounds": 0,
+  "name": "store1@motofast.office",
+  "new_password": "",
+  "notifications": 0,
+  "onboarding_status": null,
+  "phone": null,
+  "redirect_url": null,
+  "reset_password_key": null,
+  "restrict_ip": null,
+  "role_profile_name": null,
+  "role_profiles": [],
+  "roles": [
+   {
+    "role": "iStock User"
+   }
+  ],
+  "search_bar": 0,
+  "send_me_a_copy": 0,
+  "send_welcome_email": 0,
+  "show_absolute_datetime_in_timeline": 0,
+  "simultaneous_sessions": 0,
+  "social_logins": [
+   {
+    "provider": "frappe",
+    "userid": "f1f972b2f541e8f65ba8821ac555b599963a2cd",
+    "username": null
+   }
+  ],
+  "thread_notify": 0,
+  "time_zone": "Asia/Karachi",
+  "timeline": 0,
+  "unsubscribed": 0,
+  "user_emails": [],
+  "user_image": null,
+  "user_type": "System User",
+  "username": "noman",
+  "view_switcher": 0
+ },
+ {
+  "active_sessions": [],
+  "allowed_in_mentions": 0,
+  "api_key": null,
+  "api_secret": null,
+  "banner_image": null,
+  "bio": null,
+  "birth_date": null,
+  "block_modules": [],
+  "bulk_actions": 0,
+  "bypass_restrict_ip_check_if_2fa_enabled": 0,
+  "code_editor_type": null,
+  "dashboard": 0,
+  "default_app": null,
+  "default_workspace": null,
+  "defaults": [],
+  "desk_theme": null,
+  "docstatus": 0,
+  "doctype": "User",
+  "document_follow_frequency": null,
+  "document_follow_notify": 0,
+  "email": "sales1@motofast.office",
+  "email_signature": null,
+  "enabled": 1,
+  "first_name": "Nadeem Butt",
+  "follow_assigned_documents": 0,
+  "follow_commented_documents": 0,
+  "follow_created_documents": 0,
+  "follow_liked_documents": 0,
+  "follow_shared_documents": 0,
+  "form_navigation_buttons": 0,
+  "form_sidebar": 0,
+  "full_name": "Nadeem Butt",
+  "gender": null,
+  "home_settings": null,
+  "interest": null,
+  "language": null,
+  "last_active": null,
+  "last_ip": "",
+  "last_known_versions": null,
+  "last_login": "",
+  "last_name": null,
+  "last_password_reset_date": null,
+  "last_reset_password_key_generated_on": null,
+  "list_sidebar": 0,
+  "location": null,
+  "login_after": 0,
+  "login_before": 0,
+  "logout_all_sessions": 0,
+  "middle_name": null,
+  "mobile_no": null,
+  "modified": "2026-07-17 16:39:50.324027",
+  "module_profile": null,
+  "mute_sounds": 0,
+  "name": "sales1@motofast.office",
+  "new_password": "",
+  "notifications": 0,
+  "onboarding_status": null,
+  "phone": null,
+  "redirect_url": null,
+  "reset_password_key": null,
+  "restrict_ip": null,
+  "role_profile_name": null,
+  "role_profiles": [],
+  "roles": [
+   {
+    "role": "iSales User"
+   }
+  ],
+  "search_bar": 0,
+  "send_me_a_copy": 0,
+  "send_welcome_email": 0,
+  "show_absolute_datetime_in_timeline": 0,
+  "simultaneous_sessions": 0,
+  "social_logins": [
+   {
+    "provider": "frappe",
+    "userid": "c8d7e48a9ee75a9367ed6df4f9443d948b689b7",
+    "username": null
+   }
+  ],
+  "thread_notify": 0,
+  "time_zone": "Asia/Karachi",
+  "timeline": 0,
+  "unsubscribed": 0,
+  "user_emails": [],
+  "user_image": null,
+  "user_type": "System User",
+  "username": "nadeem_butt",
+  "view_switcher": 0
+ },
+ {
+  "active_sessions": [],
+  "allowed_in_mentions": 0,
+  "api_key": null,
+  "api_secret": null,
+  "banner_image": null,
+  "bio": null,
+  "birth_date": null,
+  "block_modules": [],
+  "bulk_actions": 0,
+  "bypass_restrict_ip_check_if_2fa_enabled": 0,
+  "code_editor_type": null,
+  "dashboard": 0,
+  "default_app": null,
+  "default_workspace": null,
+  "defaults": [],
+  "desk_theme": null,
+  "docstatus": 0,
+  "doctype": "User",
+  "document_follow_frequency": null,
+  "document_follow_notify": 0,
+  "email": "sales2@motofast.office",
+  "email_signature": null,
+  "enabled": 1,
+  "first_name": "ILyas Qaisar",
+  "follow_assigned_documents": 0,
+  "follow_commented_documents": 0,
+  "follow_created_documents": 0,
+  "follow_liked_documents": 0,
+  "follow_shared_documents": 0,
+  "form_navigation_buttons": 0,
+  "form_sidebar": 0,
+  "full_name": "ILyas Qaisar",
+  "gender": null,
+  "home_settings": null,
+  "interest": null,
+  "language": null,
+  "last_active": null,
+  "last_ip": "",
+  "last_known_versions": null,
+  "last_login": "",
+  "last_name": null,
+  "last_password_reset_date": null,
+  "last_reset_password_key_generated_on": null,
+  "list_sidebar": 0,
+  "location": null,
+  "login_after": 0,
+  "login_before": 0,
+  "logout_all_sessions": 0,
+  "middle_name": null,
+  "mobile_no": null,
+  "modified": "2026-07-17 16:39:50.404055",
+  "module_profile": null,
+  "mute_sounds": 0,
+  "name": "sales2@motofast.office",
+  "new_password": "",
+  "notifications": 0,
+  "onboarding_status": null,
+  "phone": null,
+  "redirect_url": null,
+  "reset_password_key": null,
+  "restrict_ip": null,
+  "role_profile_name": null,
+  "role_profiles": [],
+  "roles": [
+   {
+    "role": "iSales User"
+   }
+  ],
+  "search_bar": 0,
+  "send_me_a_copy": 0,
+  "send_welcome_email": 0,
+  "show_absolute_datetime_in_timeline": 0,
+  "simultaneous_sessions": 0,
+  "social_logins": [
+   {
+    "provider": "frappe",
+    "userid": "4d35828189845085c7df1e6137c914670e7bbe2",
+    "username": null
+   }
+  ],
+  "thread_notify": 0,
+  "time_zone": "Asia/Karachi",
+  "timeline": 0,
+  "unsubscribed": 0,
+  "user_emails": [],
+  "user_image": null,
+  "user_type": "System User",
+  "username": "ilyas_qaisar",
+  "view_switcher": 0
+ },
+ {
+  "active_sessions": [],
+  "allowed_in_mentions": 0,
+  "api_key": null,
+  "api_secret": null,
+  "banner_image": null,
+  "bio": null,
+  "birth_date": null,
+  "block_modules": [],
+  "bulk_actions": 0,
+  "bypass_restrict_ip_check_if_2fa_enabled": 0,
+  "code_editor_type": null,
+  "dashboard": 0,
+  "default_app": null,
+  "default_workspace": null,
+  "defaults": [],
+  "desk_theme": null,
+  "docstatus": 0,
+  "doctype": "User",
+  "document_follow_frequency": null,
+  "document_follow_notify": 0,
+  "email": "mfg1@motofast.office",
+  "email_signature": null,
+  "enabled": 1,
+  "first_name": "Mubashir Ali",
+  "follow_assigned_documents": 0,
+  "follow_commented_documents": 0,
+  "follow_created_documents": 0,
+  "follow_liked_documents": 0,
+  "follow_shared_documents": 0,
+  "form_navigation_buttons": 0,
+  "form_sidebar": 0,
+  "full_name": "Mubashir Ali",
+  "gender": null,
+  "home_settings": null,
+  "interest": null,
+  "language": null,
+  "last_active": null,
+  "last_ip": "",
+  "last_known_versions": null,
+  "last_login": "",
+  "last_name": null,
+  "last_password_reset_date": null,
+  "last_reset_password_key_generated_on": null,
+  "list_sidebar": 0,
+  "location": null,
+  "login_after": 0,
+  "login_before": 0,
+  "logout_all_sessions": 0,
+  "middle_name": null,
+  "mobile_no": null,
+  "modified": "2026-07-17 16:39:50.488746",
+  "module_profile": null,
+  "mute_sounds": 0,
+  "name": "mfg1@motofast.office",
+  "new_password": "",
+  "notifications": 0,
+  "onboarding_status": null,
+  "phone": null,
+  "redirect_url": null,
+  "reset_password_key": null,
+  "restrict_ip": null,
+  "role_profile_name": null,
+  "role_profiles": [],
+  "roles": [
+   {
+    "role": "iManufacture User"
+   }
+  ],
+  "search_bar": 0,
+  "send_me_a_copy": 0,
+  "send_welcome_email": 0,
+  "show_absolute_datetime_in_timeline": 0,
+  "simultaneous_sessions": 0,
+  "social_logins": [
+   {
+    "provider": "frappe",
+    "userid": "ba37ee003b436b5db7a017cff104ff9026cce5e",
+    "username": null
+   }
+  ],
+  "thread_notify": 0,
+  "time_zone": "Asia/Karachi",
+  "timeline": 0,
+  "unsubscribed": 0,
+  "user_emails": [],
+  "user_image": null,
+  "user_type": "System User",
+  "username": "mubashir_ali",
+  "view_switcher": 0
+ },
+ {
+  "active_sessions": [],
+  "allowed_in_mentions": 0,
+  "api_key": null,
+  "api_secret": null,
+  "banner_image": null,
+  "bio": null,
+  "birth_date": null,
+  "block_modules": [],
+  "bulk_actions": 0,
+  "bypass_restrict_ip_check_if_2fa_enabled": 0,
+  "code_editor_type": null,
+  "dashboard": 0,
+  "default_app": null,
+  "default_workspace": null,
+  "defaults": [],
+  "desk_theme": null,
+  "docstatus": 0,
+  "doctype": "User",
+  "document_follow_frequency": null,
+  "document_follow_notify": 0,
+  "email": "account1@motofast.office",
+  "email_signature": null,
+  "enabled": 1,
+  "first_name": "Ali Mumtaz",
+  "follow_assigned_documents": 0,
+  "follow_commented_documents": 0,
+  "follow_created_documents": 0,
+  "follow_liked_documents": 0,
+  "follow_shared_documents": 0,
+  "form_navigation_buttons": 0,
+  "form_sidebar": 0,
+  "full_name": "Ali Mumtaz",
+  "gender": null,
+  "home_settings": null,
+  "interest": null,
+  "language": null,
+  "last_active": null,
+  "last_ip": "",
+  "last_known_versions": null,
+  "last_login": "",
+  "last_name": null,
+  "last_password_reset_date": null,
+  "last_reset_password_key_generated_on": null,
+  "list_sidebar": 0,
+  "location": null,
+  "login_after": 0,
+  "login_before": 0,
+  "logout_all_sessions": 0,
+  "middle_name": null,
+  "mobile_no": null,
+  "modified": "2026-07-17 16:39:50.563502",
+  "module_profile": null,
+  "mute_sounds": 0,
+  "name": "account1@motofast.office",
+  "new_password": "",
+  "notifications": 0,
+  "onboarding_status": null,
+  "phone": null,
+  "redirect_url": null,
+  "reset_password_key": null,
+  "restrict_ip": null,
+  "role_profile_name": null,
+  "role_profiles": [],
+  "roles": [
+   {
+    "role": "iAccount User"
+   }
+  ],
+  "search_bar": 0,
+  "send_me_a_copy": 0,
+  "send_welcome_email": 0,
+  "show_absolute_datetime_in_timeline": 0,
+  "simultaneous_sessions": 0,
+  "social_logins": [
+   {
+    "provider": "frappe",
+    "userid": "641fd137777e0d6c8b5525e58f3b5f165ec8931",
+    "username": null
+   }
+  ],
+  "thread_notify": 0,
+  "time_zone": "Asia/Karachi",
+  "timeline": 0,
+  "unsubscribed": 0,
+  "user_emails": [],
+  "user_image": null,
+  "user_type": "System User",
+  "username": "ali_mumtaz",
+  "view_switcher": 0
+ }
 ]

@@ -1,0 +1,13 @@
+[
+ {
+  "bank_name": "Askari Bank Limited",
+  "bank_transaction_mapping": [],
+  "docstatus": 0,
+  "doctype": "Bank",
+  "modified": "2026-06-30 11:13:14.292086",
+  "name": "Askari Bank Limited",
+  "plaid_access_token": null,
+  "swift_number": "ASCMPKKA",
+  "website": null
+ }
+]

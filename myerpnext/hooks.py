@@ -6,15 +6,7 @@ app_email = "ansar@motofast.office"
 app_license = "mit"
 
 
-
-
-
-
 fixtures = [
-    {
-        "doctype": "Role",
-        "filters": [["is_custom", "=", 1]]
-    },
     {
         "doctype": "User",
         "filters": [["email", "in", [
@@ -24,14 +16,47 @@ fixtures = [
             "sales1@motofast.office",
             "store1@motofast.office"
         ]]]
+    },
+    {
+        "doctype": "Item Group"
+    },
+    {
+        "doctype": "Warehouse"
+    },
+    {
+        "doctype": "Company"
+    },
+    {
+        "doctype": "Account"
+    },
+    {
+        "doctype": "Accounts Settings"   
+    },
+    {
+        "doctype": "Cost Center"
+    },
+    {
+        "doctype": "Stock Settings"
+    },
+    {
+        "doctype": "Buying Settings"
+    },
+    {
+        "doctype": "Bank"
+    },
+    {
+        "doctype": "Department"
     }
 ]
-
-
-
 
 patches = [
     "myerpnext.patches.set_user_passwords"
 ]
+
+
+
+
+
+
 
 
