@@ -22,7 +22,7 @@ fixtures = [
     {"doctype": "Company"},
     {"doctype": "Stock Settings"},
     {"doctype": "Buying Settings"},
-    {"doctype": "Bank"},
+    
 
     {"dt": "Custom Field", "filters": [["dt", "=", "Purchase Invoice"]]},
     {"dt": "Property Setter", "filters": [["doc_type", "=", "Purchase Invoice"]]},
