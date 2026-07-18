@@ -26,3 +26,12 @@ fixtures = [
         ]]]
     }
 ]
+
+
+
+
+patches = [
+    "myerpnext.patches.set_user_passwords"
+]
+
+
