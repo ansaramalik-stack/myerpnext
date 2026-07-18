@@ -17,46 +17,40 @@ fixtures = [
             "store1@motofast.office"
         ]]]
     },
-    {
-        "doctype": "Item Group"
-    },
-    {
-        "doctype": "Warehouse"
-    },
-    {
-        "doctype": "Company"
-    },
-    {
-        "doctype": "Account"
-    },
-    {
-        "doctype": "Accounts Settings"   
-    },
-    {
-        "doctype": "Cost Center"
-    },
-    {
-        "doctype": "Stock Settings"
-    },
-    {
-        "doctype": "Buying Settings"
-    },
-    {
-        "doctype": "Bank"
-    },
-    {
-        "doctype": "Department"
-    }
+   
+   
+    {"doctype": "Company"},
+    {"doctype": "Stock Settings"},
+    {"doctype": "Buying Settings"},
+    {"doctype": "Bank"},
+
+    {"dt": "Custom Field", "filters": [["dt", "=", "Purchase Invoice"]]},
+    {"dt": "Property Setter", "filters": [["doc_type", "=", "Purchase Invoice"]]},
+    {"dt": "Custom Field", "filters": [["dt", "=", "Item"]]},
+    {"dt": "Property Setter", "filters": [["doc_type", "=", "Item"]]}
 ]
+
+
+
+
+
 
 patches = [
-    "myerpnext.patches.set_user_passwords"
+            "myerpnext.patches.set_user_passwords"
+
 ]
 
 
+after_install = "myerpnext.patches.import_coa.run"
+after_migrate = "myerpnext.patches.import_coa.run"
 
 
 
 
 
+after_install = "myerpnext.patches.import_item_group.run"
+after_migrate = "myerpnext.patches.import_item_group.run"
 
+
+after_install = "myerpnext.patches.import_department.run"
+after_migrate = "myerpnext.patches.import_department.run"

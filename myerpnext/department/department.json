@@ -1,0 +1,422 @@
+[
+  {
+    "name": "All Departments",
+    "department_name": "All Departments",
+    "company": null,
+    "parent_department": "",
+    "is_group": 1,
+    "lft": 1,
+    "rgt": 94,
+    "doctype": "Department"
+  },
+  {
+    "name": "Accounts - MFI",
+    "department_name": "Accounts",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 0,
+    "lft": 2,
+    "rgt": 3,
+    "doctype": "Department"
+  },
+  {
+    "name": "Sales - MFI",
+    "department_name": "Sales",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 0,
+    "lft": 26,
+    "rgt": 27,
+    "doctype": "Department"
+  },
+  {
+    "name": "Purchase - MFI",
+    "department_name": "Purchase",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 0,
+    "lft": 20,
+    "rgt": 21,
+    "doctype": "Department"
+  },
+  {
+    "name": "Operations - MFI",
+    "department_name": "Operations",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 0,
+    "lft": 16,
+    "rgt": 17,
+    "doctype": "Department"
+  },
+  {
+    "name": "Dispatch - MFI",
+    "department_name": "Dispatch",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 0,
+    "lft": 6,
+    "rgt": 7,
+    "doctype": "Department"
+  },
+  {
+    "name": "Customer Service - MFI",
+    "department_name": "Customer Service",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 0,
+    "lft": 4,
+    "rgt": 5,
+    "doctype": "Department"
+  },
+  {
+    "name": "Management - MFI",
+    "department_name": "Management",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 0,
+    "lft": 12,
+    "rgt": 13,
+    "doctype": "Department"
+  },
+  {
+    "name": "Legal - MFI",
+    "department_name": "Legal",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 0,
+    "lft": 10,
+    "rgt": 11,
+    "doctype": "Department"
+  },
+  {
+    "name": "Production Departments - MFI",
+    "department_name": "Production Departments",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 1,
+    "lft": 28,
+    "rgt": 65,
+    "doctype": "Department"
+  },
+  {
+    "name": "Shared Support Departments - MFI",
+    "department_name": "Shared Support Departments",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 1,
+    "lft": 66,
+    "rgt": 75,
+    "doctype": "Department"
+  },
+  {
+    "name": "Business & Administrative Departments - MFI",
+    "department_name": "Business & Administrative Departments",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 1,
+    "lft": 76,
+    "rgt": 85,
+    "doctype": "Department"
+  },
+  {
+    "name": "Specialized Departments - MFI",
+    "department_name": "Specialized Departments",
+    "company": "MOTOFAST International",
+    "parent_department": "All Departments",
+    "is_group": 1,
+    "lft": 86,
+    "rgt": 93,
+    "doctype": "Department"
+  },
+  {
+    "name": "Sales & Marketing  - MFI",
+    "department_name": "Sales & Marketing ",
+    "company": "MOTOFAST International",
+    "parent_department": "Business & Administrative Departments - MFI",
+    "is_group": 0,
+    "lft": 77,
+    "rgt": 78,
+    "doctype": "Department"
+  },
+  {
+    "name": "Accounts & Finance  - MFI",
+    "department_name": "Accounts & Finance ",
+    "company": "MOTOFAST International",
+    "parent_department": "Business & Administrative Departments - MFI",
+    "is_group": 0,
+    "lft": 79,
+    "rgt": 80,
+    "doctype": "Department"
+  },
+  {
+    "name": "HR & Compliance  - MFI",
+    "department_name": "HR & Compliance ",
+    "company": "MOTOFAST International",
+    "parent_department": "Business & Administrative Departments - MFI",
+    "is_group": 0,
+    "lft": 81,
+    "rgt": 82,
+    "doctype": "Department"
+  },
+  {
+    "name": "Logistics & Export  - MFI",
+    "department_name": "Logistics & Export ",
+    "company": "MOTOFAST International",
+    "parent_department": "Business & Administrative Departments - MFI",
+    "is_group": 0,
+    "lft": 83,
+    "rgt": 84,
+    "doctype": "Department"
+  },
+  {
+    "name": "Design & R&D  - MFI",
+    "department_name": "Design & R&D ",
+    "company": "MOTOFAST International",
+    "parent_department": "Specialized Departments - MFI",
+    "is_group": 0,
+    "lft": 87,
+    "rgt": 88,
+    "doctype": "Department"
+  },
+  {
+    "name": "Leather Processing  - MFI",
+    "department_name": "Leather Processing ",
+    "company": "MOTOFAST International",
+    "parent_department": "Specialized Departments - MFI",
+    "is_group": 0,
+    "lft": 89,
+    "rgt": 90,
+    "doctype": "Department"
+  },
+  {
+    "name": "Textile Processing  - MFI",
+    "department_name": "Textile Processing ",
+    "company": "MOTOFAST International",
+    "parent_department": "Specialized Departments - MFI",
+    "is_group": 0,
+    "lft": 91,
+    "rgt": 92,
+    "doctype": "Department"
+  },
+  {
+    "name": "Cutting & Sampling - MFI",
+    "department_name": "Cutting & Sampling",
+    "company": "MOTOFAST International",
+    "parent_department": "Shared Support Departments - MFI",
+    "is_group": 0,
+    "lft": 67,
+    "rgt": 68,
+    "doctype": "Department"
+  },
+  {
+    "name": "Quality Control  - MFI",
+    "department_name": "Quality Control ",
+    "company": "MOTOFAST International",
+    "parent_department": "Shared Support Departments - MFI",
+    "is_group": 0,
+    "lft": 69,
+    "rgt": 70,
+    "doctype": "Department"
+  },
+  {
+    "name": "Finishing & Packing - MFI",
+    "department_name": "Finishing & Packing",
+    "company": "MOTOFAST International",
+    "parent_department": "Shared Support Departments - MFI",
+    "is_group": 0,
+    "lft": 71,
+    "rgt": 72,
+    "doctype": "Department"
+  },
+  {
+    "name": "Maintenance - MFI",
+    "department_name": "Maintenance",
+    "company": "MOTOFAST International",
+    "parent_department": "Shared Support Departments - MFI",
+    "is_group": 0,
+    "lft": 73,
+    "rgt": 74,
+    "doctype": "Department"
+  },
+  {
+    "name": "Gloves Production - MFI",
+    "department_name": "Gloves Production",
+    "company": "MOTOFAST International",
+    "parent_department": "Production Departments - MFI",
+    "is_group": 1,
+    "lft": 29,
+    "rgt": 36,
+    "doctype": "Department"
+  },
+  {
+    "name": "Shoes Production - MFI",
+    "department_name": "Shoes Production",
+    "company": "MOTOFAST International",
+    "parent_department": "Production Departments - MFI",
+    "is_group": 1,
+    "lft": 37,
+    "rgt": 42,
+    "doctype": "Department"
+  },
+  {
+    "name": "Motorbike Leather Garments - MFI",
+    "department_name": "Motorbike Leather Garments",
+    "company": "MOTOFAST International",
+    "parent_department": "Production Departments - MFI",
+    "is_group": 1,
+    "lft": 43,
+    "rgt": 50,
+    "doctype": "Department"
+  },
+  {
+    "name": "Textile Garments - MFI",
+    "department_name": "Textile Garments",
+    "company": "MOTOFAST International",
+    "parent_department": "Production Departments - MFI",
+    "is_group": 1,
+    "lft": 51,
+    "rgt": 58,
+    "doctype": "Department"
+  },
+  {
+    "name": "Fashion Garments - MFI",
+    "department_name": "Fashion Garments",
+    "company": "MOTOFAST International",
+    "parent_department": "Production Departments - MFI",
+    "is_group": 1,
+    "lft": 59,
+    "rgt": 64,
+    "doctype": "Department"
+  },
+  {
+    "name": "Cutting Section - MFI",
+    "department_name": "Cutting Section",
+    "company": "MOTOFAST International",
+    "parent_department": "Gloves Production - MFI",
+    "is_group": 0,
+    "lft": 30,
+    "rgt": 31,
+    "doctype": "Department"
+  },
+  {
+    "name": "Stitching Section - MFI",
+    "department_name": "Stitching Section",
+    "company": "MOTOFAST International",
+    "parent_department": "Gloves Production - MFI",
+    "is_group": 0,
+    "lft": 32,
+    "rgt": 33,
+    "doctype": "Department"
+  },
+  {
+    "name": "Finishing & QC - MFI",
+    "department_name": "Finishing & QC",
+    "company": "MOTOFAST International",
+    "parent_department": "Gloves Production - MFI",
+    "is_group": 0,
+    "lft": 34,
+    "rgt": 35,
+    "doctype": "Department"
+  },
+  {
+    "name": "Molding Section - MFI",
+    "department_name": "Molding Section",
+    "company": "MOTOFAST International",
+    "parent_department": "Shoes Production - MFI",
+    "is_group": 0,
+    "lft": 38,
+    "rgt": 39,
+    "doctype": "Department"
+  },
+  {
+    "name": "Sole Attachment & Finishing - MFI",
+    "department_name": "Sole Attachment & Finishing",
+    "company": "MOTOFAST International",
+    "parent_department": "Shoes Production - MFI",
+    "is_group": 0,
+    "lft": 40,
+    "rgt": 41,
+    "doctype": "Department"
+  },
+  {
+    "name": "Leather Cutting - MFI",
+    "department_name": "Leather Cutting",
+    "company": "MOTOFAST International",
+    "parent_department": "Motorbike Leather Garments - MFI",
+    "is_group": 0,
+    "lft": 44,
+    "rgt": 45,
+    "doctype": "Department"
+  },
+  {
+    "name": "Stitching & Assembly - MFI",
+    "department_name": "Stitching & Assembly",
+    "company": "MOTOFAST International",
+    "parent_department": "Motorbike Leather Garments - MFI",
+    "is_group": 0,
+    "lft": 46,
+    "rgt": 47,
+    "doctype": "Department"
+  },
+  {
+    "name": "Protective Gear QC - MFI",
+    "department_name": "Protective Gear QC",
+    "company": "MOTOFAST International",
+    "parent_department": "Motorbike Leather Garments - MFI",
+    "is_group": 0,
+    "lft": 48,
+    "rgt": 49,
+    "doctype": "Department"
+  },
+  {
+    "name": "Fabric Cutting - MFI",
+    "department_name": "Fabric Cutting",
+    "company": "MOTOFAST International",
+    "parent_department": "Textile Garments - MFI",
+    "is_group": 0,
+    "lft": 52,
+    "rgt": 53,
+    "doctype": "Department"
+  },
+  {
+    "name": "Stitching Lines - MFI",
+    "department_name": "Stitching Lines",
+    "company": "MOTOFAST International",
+    "parent_department": "Textile Garments - MFI",
+    "is_group": 0,
+    "lft": 54,
+    "rgt": 55,
+    "doctype": "Department"
+  },
+  {
+    "name": "Ironing & Packing - MFI",
+    "department_name": "Ironing & Packing",
+    "company": "MOTOFAST International",
+    "parent_department": "Textile Garments - MFI",
+    "is_group": 0,
+    "lft": 56,
+    "rgt": 57,
+    "doctype": "Department"
+  },
+  {
+    "name": "Design & Sampling - MFI",
+    "department_name": "Design & Sampling",
+    "company": "MOTOFAST International",
+    "parent_department": "Fashion Garments - MFI",
+    "is_group": 0,
+    "lft": 60,
+    "rgt": 61,
+    "doctype": "Department"
+  },
+  {
+    "name": "Stitching & Embellishment - MFI",
+    "department_name": "Stitching & Embellishment",
+    "company": "MOTOFAST International",
+    "parent_department": "Fashion Garments - MFI",
+    "is_group": 0,
+    "lft": 62,
+    "rgt": 63,
+    "doctype": "Department"
+  }
+]

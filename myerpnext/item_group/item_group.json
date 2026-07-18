@@ -1,0 +1,515 @@
+[
+  {
+    "name": "Land",
+    "item_group_name": "Land",
+    "parent_item_group": "Fixed Assets",
+    "is_group": 0,
+    "lft": 101,
+    "rgt": 102,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Non-Stock Consumables",
+    "item_group_name": "Non-Stock Consumables",
+    "parent_item_group": "All Item Groups",
+    "is_group": 0,
+    "lft": 112,
+    "rgt": 113,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Cleaning",
+    "item_group_name": "Cleaning",
+    "parent_item_group": "Consumable",
+    "is_group": 0,
+    "lft": 84,
+    "rgt": 85,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Specialized Production Assets",
+    "item_group_name": "Specialized Production Assets",
+    "parent_item_group": "Fixed Assets",
+    "is_group": 0,
+    "lft": 99,
+    "rgt": 100,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Office & IT Equipment",
+    "item_group_name": "Office & IT Equipment",
+    "parent_item_group": "Fixed Assets",
+    "is_group": 0,
+    "lft": 97,
+    "rgt": 98,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Vehicles",
+    "item_group_name": "Vehicles",
+    "parent_item_group": "Fixed Assets",
+    "is_group": 0,
+    "lft": 95,
+    "rgt": 96,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Machinery & Equipment",
+    "item_group_name": "Machinery & Equipment",
+    "parent_item_group": "Fixed Assets",
+    "is_group": 0,
+    "lft": 93,
+    "rgt": 94,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Fixed Assets",
+    "item_group_name": "Fixed Assets",
+    "parent_item_group": "All Item Groups",
+    "is_group": 1,
+    "lft": 92,
+    "rgt": 103,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Sub Assemblies",
+    "item_group_name": "Sub Assemblies",
+    "parent_item_group": "All Item Groups",
+    "is_group": 0,
+    "lft": 90,
+    "rgt": 91,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Tape",
+    "item_group_name": "Tape",
+    "parent_item_group": "Consumable",
+    "is_group": 0,
+    "lft": 82,
+    "rgt": 83,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Tools & Accessories",
+    "item_group_name": "Tools & Accessories",
+    "parent_item_group": "Consumable",
+    "is_group": 0,
+    "lft": 80,
+    "rgt": 81,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Machine Parts",
+    "item_group_name": "Machine Parts",
+    "parent_item_group": "Consumable",
+    "is_group": 0,
+    "lft": 78,
+    "rgt": 79,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Stationery",
+    "item_group_name": "Stationery",
+    "parent_item_group": "Consumable",
+    "is_group": 0,
+    "lft": 76,
+    "rgt": 77,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Packing Material",
+    "item_group_name": "Packing Material",
+    "parent_item_group": "Consumable",
+    "is_group": 0,
+    "lft": 74,
+    "rgt": 75,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Chemicals",
+    "item_group_name": "Chemicals",
+    "parent_item_group": "Consumable",
+    "is_group": 0,
+    "lft": 72,
+    "rgt": 73,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Miscellaneous",
+    "item_group_name": "Miscellaneous",
+    "parent_item_group": "Stock Items",
+    "is_group": 0,
+    "lft": 19,
+    "rgt": 20,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Leather Suede67",
+    "item_group_name": "Leather Suede67",
+    "parent_item_group": "All Leather",
+    "is_group": 0,
+    "lft": 67,
+    "rgt": 68,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Leather Goat67",
+    "item_group_name": "Leather Goat67",
+    "parent_item_group": "All Leather",
+    "is_group": 0,
+    "lft": 65,
+    "rgt": 66,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Leather Sheep67",
+    "item_group_name": "Leather Sheep67",
+    "parent_item_group": "All Leather",
+    "is_group": 0,
+    "lft": 63,
+    "rgt": 64,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Leather Cow78",
+    "item_group_name": "Leather Cow78",
+    "parent_item_group": "All Leather",
+    "is_group": 0,
+    "lft": 61,
+    "rgt": 62,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Leather Kangro78",
+    "item_group_name": "Leather Kangro78",
+    "parent_item_group": "All Leather",
+    "is_group": 0,
+    "lft": 59,
+    "rgt": 60,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Leather Cow1213",
+    "item_group_name": "Leather Cow1213",
+    "parent_item_group": "All Leather",
+    "is_group": 0,
+    "lft": 57,
+    "rgt": 58,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "TagCard",
+    "item_group_name": "TagCard",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 54,
+    "rgt": 55,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Buckle",
+    "item_group_name": "Buckle",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 52,
+    "rgt": 53,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Protector",
+    "item_group_name": "Protector",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 50,
+    "rgt": 51,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Mold",
+    "item_group_name": "Mold",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 48,
+    "rgt": 49,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Anwar Tape",
+    "item_group_name": "Anwar Tape",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 46,
+    "rgt": 47,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Rexine",
+    "item_group_name": "Rexine",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 44,
+    "rgt": 45,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Magzi",
+    "item_group_name": "Magzi",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 42,
+    "rgt": 43,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Ribbon",
+    "item_group_name": "Ribbon",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 40,
+    "rgt": 41,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Velcro",
+    "item_group_name": "Velcro",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 38,
+    "rgt": 39,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Elastic",
+    "item_group_name": "Elastic",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 36,
+    "rgt": 37,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Button",
+    "item_group_name": "Button",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 34,
+    "rgt": 35,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Rubber",
+    "item_group_name": "Rubber",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 32,
+    "rgt": 33,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Foam",
+    "item_group_name": "Foam",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 30,
+    "rgt": 31,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Label",
+    "item_group_name": "Label",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 28,
+    "rgt": 29,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Fabric",
+    "item_group_name": "Fabric",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 26,
+    "rgt": 27,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Thread",
+    "item_group_name": "Thread",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 24,
+    "rgt": 25,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Zipper",
+    "item_group_name": "Zipper",
+    "parent_item_group": "Raw Materials",
+    "is_group": 0,
+    "lft": 22,
+    "rgt": 23,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Miscellaneous Non\u2011Stock Items",
+    "item_group_name": "Miscellaneous Non\u2011Stock Items",
+    "parent_item_group": "Non-Stock Items",
+    "is_group": 0,
+    "lft": 3,
+    "rgt": 4,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Marketing & Promotion",
+    "item_group_name": "Marketing & Promotion",
+    "parent_item_group": "Consumable Operational",
+    "is_group": 0,
+    "lft": 14,
+    "rgt": 15,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "IT & Software Licenses",
+    "item_group_name": "IT & Software Licenses",
+    "parent_item_group": "Consumable Operational",
+    "is_group": 0,
+    "lft": 12,
+    "rgt": 13,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Office Supplies (Stationery, Consumables)",
+    "item_group_name": "Office Supplies (Stationery, Consumables)",
+    "parent_item_group": "Consumable Operational",
+    "is_group": 0,
+    "lft": 10,
+    "rgt": 11,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Utilities (Electricity, Water, Gas)",
+    "item_group_name": "Utilities (Electricity, Water, Gas)",
+    "parent_item_group": "Consumable Operational",
+    "is_group": 0,
+    "lft": 8,
+    "rgt": 9,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Fuel & Transport",
+    "item_group_name": "Fuel & Transport",
+    "parent_item_group": "Consumable Operational",
+    "is_group": 0,
+    "lft": 6,
+    "rgt": 7,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Repair & Maintenance Services",
+    "item_group_name": "Repair & Maintenance Services",
+    "parent_item_group": "Services",
+    "is_group": 0,
+    "lft": 109,
+    "rgt": 110,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Customs & Clearing Services",
+    "item_group_name": "Customs & Clearing Services",
+    "parent_item_group": "Services",
+    "is_group": 0,
+    "lft": 107,
+    "rgt": 108,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Freight & Logistics Services",
+    "item_group_name": "Freight & Logistics Services",
+    "parent_item_group": "Services",
+    "is_group": 0,
+    "lft": 105,
+    "rgt": 106,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Finished Products",
+    "item_group_name": "Finished Products",
+    "parent_item_group": "All Item Groups",
+    "is_group": 1,
+    "lft": 88,
+    "rgt": 89,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Services",
+    "item_group_name": "Services",
+    "parent_item_group": "All Item Groups",
+    "is_group": 1,
+    "lft": 104,
+    "rgt": 111,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "All Leather",
+    "item_group_name": "All Leather",
+    "parent_item_group": "Raw Materials",
+    "is_group": 1,
+    "lft": 56,
+    "rgt": 69,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Consumable",
+    "item_group_name": "Consumable",
+    "parent_item_group": "Stock Items",
+    "is_group": 1,
+    "lft": 71,
+    "rgt": 86,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Raw Materials",
+    "item_group_name": "Raw Materials",
+    "parent_item_group": "Stock Items",
+    "is_group": 1,
+    "lft": 21,
+    "rgt": 70,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Stock Items",
+    "item_group_name": "Stock Items",
+    "parent_item_group": "All Item Groups",
+    "is_group": 1,
+    "lft": 18,
+    "rgt": 87,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Non-Stock Items",
+    "item_group_name": "Non-Stock Items",
+    "parent_item_group": "All Item Groups",
+    "is_group": 1,
+    "lft": 2,
+    "rgt": 17,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "Consumable Operational",
+    "item_group_name": "Consumable Operational",
+    "parent_item_group": "Non-Stock Items",
+    "is_group": 1,
+    "lft": 5,
+    "rgt": 16,
+    "doctype": "Item Group"
+  },
+  {
+    "name": "All Item Groups",
+    "item_group_name": "All Item Groups",
+    "parent_item_group": "",
+    "is_group": 1,
+    "lft": 1,
+    "rgt": 114,
+    "doctype": "Item Group"
+  }
+]
